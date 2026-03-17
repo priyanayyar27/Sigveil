@@ -1,0 +1,645 @@
+{
+  "patients": [
+    {
+      "id": "SV-001",
+      "demographics": {
+        "name": "Robert Chen",
+        "age": 62,
+        "sex": "Male",
+        "weight_kg": 78,
+        "height_cm": 175,
+        "bmi": 25.5,
+        "ethnicity": "Asian",
+        "alcohol_use": "Social (2-3 drinks/week, self-reported)",
+        "smoking": "Former (quit 2019)"
+      },
+      "conditions": [
+        {"name": "Rheumatoid Arthritis", "icd10": "M05.79", "onset": "2018-03-15", "status": "Active"},
+        {"name": "Atrial Fibrillation", "icd10": "I48.91", "onset": "2021-06-20", "status": "Active"},
+        {"name": "Hypertension", "icd10": "I10", "onset": "2015-01-10", "status": "Controlled"},
+        {"name": "Type 2 Diabetes", "icd10": "E11.9", "onset": "2019-08-01", "status": "Controlled"}
+      ],
+      "medications": [
+        {
+          "name": "Methotrexate",
+          "dose": "15mg weekly",
+          "route": "Oral",
+          "start_date": "2018-04-01",
+          "indication": "Rheumatoid Arthritis",
+          "hepatotoxic": true,
+          "hepatotoxicity_incidence": "14.5%",
+          "monitoring_required": "LFTs every 4-8 weeks",
+          "fda_black_box": true,
+          "black_box_warnings": ["Hepatotoxicity", "Bone marrow suppression", "Renal toxicity", "Pulmonary toxicity"]
+        },
+        {
+          "name": "Amiodarone",
+          "dose": "200mg daily",
+          "route": "Oral",
+          "start_date": "2021-07-01",
+          "indication": "Atrial Fibrillation",
+          "hepatotoxic": true,
+          "hepatotoxicity_incidence": "15-50% (elevated LFTs)",
+          "monitoring_required": "LFTs every 6 months",
+          "fda_black_box": true,
+          "black_box_warnings": ["Pulmonary toxicity", "Hepatotoxicity", "Proarrhythmia"]
+        },
+        {
+          "name": "Lisinopril",
+          "dose": "20mg daily",
+          "route": "Oral",
+          "start_date": "2015-02-01",
+          "indication": "Hypertension",
+          "hepatotoxic": false
+        },
+        {
+          "name": "Metformin",
+          "dose": "1000mg twice daily",
+          "route": "Oral",
+          "start_date": "2019-09-01",
+          "indication": "Type 2 Diabetes",
+          "hepatotoxic": false
+        },
+        {
+          "name": "Folic Acid",
+          "dose": "1mg daily",
+          "route": "Oral",
+          "start_date": "2018-04-01",
+          "indication": "Methotrexate supplementation",
+          "hepatotoxic": false
+        }
+      ],
+      "lab_history": [
+        {
+          "date": "2025-08-15",
+          "results": {
+            "ALT": {"value": 42, "unit": "U/L", "reference_range": "7-56", "flag": "Normal"},
+            "AST": {"value": 38, "unit": "U/L", "reference_range": "10-40", "flag": "Normal"},
+            "ALP": {"value": 95, "unit": "U/L", "reference_range": "44-147", "flag": "Normal"},
+            "Total_Bilirubin": {"value": 0.8, "unit": "mg/dL", "reference_range": "0.1-1.2", "flag": "Normal"},
+            "Albumin": {"value": 4.1, "unit": "g/dL", "reference_range": "3.5-5.5", "flag": "Normal"},
+            "Creatinine": {"value": 1.0, "unit": "mg/dL", "reference_range": "0.7-1.3", "flag": "Normal"},
+            "Platelet_Count": {"value": 210, "unit": "x10^3/uL", "reference_range": "150-400", "flag": "Normal"},
+            "WBC": {"value": 6.8, "unit": "x10^3/uL", "reference_range": "4.5-11.0", "flag": "Normal"}
+          }
+        },
+        {
+          "date": "2025-10-20",
+          "results": {
+            "ALT": {"value": 78, "unit": "U/L", "reference_range": "7-56", "flag": "HIGH"},
+            "AST": {"value": 65, "unit": "U/L", "reference_range": "10-40", "flag": "HIGH"},
+            "ALP": {"value": 112, "unit": "U/L", "reference_range": "44-147", "flag": "Normal"},
+            "Total_Bilirubin": {"value": 1.0, "unit": "mg/dL", "reference_range": "0.1-1.2", "flag": "Normal"},
+            "Albumin": {"value": 3.9, "unit": "g/dL", "reference_range": "3.5-5.5", "flag": "Normal"},
+            "Creatinine": {"value": 1.1, "unit": "mg/dL", "reference_range": "0.7-1.3", "flag": "Normal"},
+            "Platelet_Count": {"value": 195, "unit": "x10^3/uL", "reference_range": "150-400", "flag": "Normal"},
+            "WBC": {"value": 5.9, "unit": "x10^3/uL", "reference_range": "4.5-11.0", "flag": "Normal"}
+          }
+        },
+        {
+          "date": "2025-12-18",
+          "results": {
+            "ALT": {"value": 134, "unit": "U/L", "reference_range": "7-56", "flag": "HIGH"},
+            "AST": {"value": 98, "unit": "U/L", "reference_range": "10-40", "flag": "HIGH"},
+            "ALP": {"value": 156, "unit": "U/L", "reference_range": "44-147", "flag": "HIGH"},
+            "Total_Bilirubin": {"value": 1.4, "unit": "mg/dL", "reference_range": "0.1-1.2", "flag": "HIGH"},
+            "Albumin": {"value": 3.6, "unit": "g/dL", "reference_range": "3.5-5.5", "flag": "Normal"},
+            "Creatinine": {"value": 1.2, "unit": "mg/dL", "reference_range": "0.7-1.3", "flag": "Normal"},
+            "Platelet_Count": {"value": 178, "unit": "x10^3/uL", "reference_range": "150-400", "flag": "Normal"},
+            "WBC": {"value": 5.2, "unit": "x10^3/uL", "reference_range": "4.5-11.0", "flag": "Normal"}
+          }
+        },
+        {
+          "date": "2026-02-10",
+          "results": {
+            "ALT": {"value": 187, "unit": "U/L", "reference_range": "7-56", "flag": "CRITICAL HIGH"},
+            "AST": {"value": 142, "unit": "U/L", "reference_range": "10-40", "flag": "CRITICAL HIGH"},
+            "ALP": {"value": 198, "unit": "U/L", "reference_range": "44-147", "flag": "HIGH"},
+            "Total_Bilirubin": {"value": 2.1, "unit": "mg/dL", "reference_range": "0.1-1.2", "flag": "HIGH"},
+            "Albumin": {"value": 3.3, "unit": "g/dL", "reference_range": "3.5-5.5", "flag": "LOW"},
+            "Creatinine": {"value": 1.3, "unit": "mg/dL", "reference_range": "0.7-1.3", "flag": "Normal"},
+            "Platelet_Count": {"value": 162, "unit": "x10^3/uL", "reference_range": "150-400", "flag": "Normal"},
+            "WBC": {"value": 4.8, "unit": "x10^3/uL", "reference_range": "4.5-11.0", "flag": "Normal"},
+            "GGT": {"value": 89, "unit": "U/L", "reference_range": "9-48", "flag": "HIGH"},
+            "INR": {"value": 1.3, "unit": "", "reference_range": "0.8-1.1", "flag": "HIGH"}
+          }
+        }
+      ],
+      "clinical_notes": [
+        {
+          "date": "2025-10-20",
+          "author": "Dr. Sarah Kim, Rheumatology",
+          "note": "Patient reports mild fatigue over past 2 weeks. Attributes to work stress. RA well-controlled on current regimen. Lab results show mild ALT elevation (78, prev 42). Will monitor. Continue methotrexate 15mg weekly."
+        },
+        {
+          "date": "2025-12-18",
+          "author": "Dr. Sarah Kim, Rheumatology",
+          "note": "Follow-up visit. Patient reports persistent fatigue, decreased appetite, and occasional nausea. Denies jaundice, abdominal pain, or dark urine. LFTs further elevated - ALT 134, AST 98. Discussed with patient. Will recheck in 8 weeks. Consider hepatology referral if worsening."
+        },
+        {
+          "date": "2026-02-10",
+          "author": "Dr. Sarah Kim, Rheumatology",
+          "note": "Urgent follow-up. Patient reports worsening fatigue, nausea, and new onset mild RUQ discomfort. Weight loss 3kg over 2 months. Wife reports skin appears slightly yellow. Labs show significant LFT elevation - ALT 187 (3.3x ULN), AST 142 (3.6x ULN), bilirubin 2.1. Albumin declining. GGT elevated. Concern for drug-induced liver injury. Differential: methotrexate hepatotoxicity vs amiodarone hepatotoxicity vs combined effect. Holding methotrexate. Hepatology referral placed. Discussed with Dr. Patel (Cardiology) re: amiodarone."
+        }
+      ],
+      "prior_adr_history": [
+        {"drug": "Sulfasalazine", "reaction": "GI intolerance (nausea/vomiting)", "year": 2018, "severity": "Moderate"}
+      ],
+      "allergies": ["Penicillin (rash)"]
+    },
+    {
+      "id": "SV-002",
+      "demographics": {
+        "name": "Maria Santos",
+        "age": 55,
+        "sex": "Female",
+        "weight_kg": 68,
+        "height_cm": 162,
+        "bmi": 25.9,
+        "ethnicity": "Hispanic",
+        "alcohol_use": "None",
+        "smoking": "Never"
+      },
+      "conditions": [
+        {"name": "Breast Cancer (post-treatment)", "icd10": "C50.919", "onset": "2023-06-01", "status": "Remission"},
+        {"name": "Rheumatoid Arthritis", "icd10": "M05.79", "onset": "2020-01-15", "status": "Active"},
+        {"name": "Hypothyroidism", "icd10": "E03.9", "onset": "2022-03-01", "status": "Controlled"}
+      ],
+      "medications": [
+        {
+          "name": "Methotrexate",
+          "dose": "12.5mg weekly",
+          "route": "Oral",
+          "start_date": "2020-03-01",
+          "indication": "Rheumatoid Arthritis",
+          "hepatotoxic": true
+        },
+        {
+          "name": "Tamoxifen",
+          "dose": "20mg daily",
+          "route": "Oral",
+          "start_date": "2024-01-15",
+          "indication": "Breast Cancer adjuvant therapy",
+          "hepatotoxic": true,
+          "hepatotoxicity_incidence": "2-3% (fatty liver/steatohepatitis)"
+        },
+        {
+          "name": "Levothyroxine",
+          "dose": "75mcg daily",
+          "route": "Oral",
+          "start_date": "2022-04-01",
+          "indication": "Hypothyroidism",
+          "hepatotoxic": false
+        }
+      ],
+      "lab_history": [
+        {
+          "date": "2025-11-01",
+          "results": {
+            "ALT": {"value": 35, "unit": "U/L", "reference_range": "7-56", "flag": "Normal"},
+            "AST": {"value": 30, "unit": "U/L", "reference_range": "10-40", "flag": "Normal"}
+          }
+        },
+        {
+          "date": "2026-02-10",
+          "results": {
+            "ALT": {"value": 52, "unit": "U/L", "reference_range": "7-56", "flag": "Normal"},
+            "AST": {"value": 41, "unit": "U/L", "reference_range": "10-40", "flag": "Borderline HIGH"}
+          }
+        }
+      ],
+      "clinical_notes": [
+        {
+          "date": "2026-02-10",
+          "author": "Dr. James Wright, Rheumatology",
+          "note": "Routine follow-up. Patient feeling well. Mild joint stiffness in mornings but manageable. Labs essentially normal with borderline AST. Continue current regimen. Recheck in 3 months."
+        }
+      ]
+    },
+    {
+      "id": "SV-003",
+      "demographics": {
+        "name": "David Williams",
+        "age": 71,
+        "sex": "Male",
+        "weight_kg": 92,
+        "height_cm": 180,
+        "bmi": 28.4,
+        "ethnicity": "Caucasian",
+        "alcohol_use": "Moderate (4-5 drinks/week, self-reported)",
+        "smoking": "Current (10/day)"
+      },
+      "conditions": [
+        {"name": "Atrial Fibrillation", "icd10": "I48.91", "onset": "2019-11-01", "status": "Active"},
+        {"name": "Heart Failure (HFrEF)", "icd10": "I50.22", "onset": "2020-05-15", "status": "Stable"},
+        {"name": "COPD", "icd10": "J44.1", "onset": "2017-08-01", "status": "Active"},
+        {"name": "Gout", "icd10": "M10.9", "onset": "2022-01-01", "status": "Intermittent"}
+      ],
+      "medications": [
+        {
+          "name": "Amiodarone",
+          "dose": "200mg daily",
+          "route": "Oral",
+          "start_date": "2019-12-01",
+          "indication": "Atrial Fibrillation",
+          "hepatotoxic": true
+        },
+        {
+          "name": "Carvedilol",
+          "dose": "25mg twice daily",
+          "route": "Oral",
+          "start_date": "2020-06-01",
+          "indication": "Heart Failure",
+          "hepatotoxic": false
+        },
+        {
+          "name": "Allopurinol",
+          "dose": "300mg daily",
+          "route": "Oral",
+          "start_date": "2022-02-01",
+          "indication": "Gout prophylaxis",
+          "hepatotoxic": true,
+          "hepatotoxicity_incidence": "1-2%"
+        },
+        {
+          "name": "Warfarin",
+          "dose": "5mg daily",
+          "route": "Oral",
+          "start_date": "2020-01-01",
+          "indication": "Atrial Fibrillation (anticoagulation)",
+          "hepatotoxic": false
+        }
+      ],
+      "lab_history": [
+        {
+          "date": "2025-09-01",
+          "results": {
+            "ALT": {"value": 48, "unit": "U/L", "reference_range": "7-56", "flag": "Normal"},
+            "AST": {"value": 44, "unit": "U/L", "reference_range": "10-40", "flag": "HIGH"}
+          }
+        },
+        {
+          "date": "2026-02-10",
+          "results": {
+            "ALT": {"value": 95, "unit": "U/L", "reference_range": "7-56", "flag": "HIGH"},
+            "AST": {"value": 82, "unit": "U/L", "reference_range": "10-40", "flag": "HIGH"},
+            "GGT": {"value": 120, "unit": "U/L", "reference_range": "9-48", "flag": "HIGH"}
+          }
+        }
+      ],
+      "clinical_notes": [
+        {
+          "date": "2026-02-10",
+          "author": "Dr. Patel, Cardiology",
+          "note": "Patient presents for routine cardiology follow-up. Reports increased shortness of breath and fatigue. COPD vs HF exacerbation. Elevated LFTs noted — ALT 95, AST 82, GGT 120. Possible amiodarone hepatotoxicity vs alcohol-related. Note: patient self-reports 4-5 drinks/week but GGT pattern suggests possible underreporting. Will order hepatic panel and abdominal ultrasound."
+        }
+      ]
+    },
+    {
+      "id": "SV-004",
+      "demographics": {
+        "name": "Jennifer Park",
+        "age": 45,
+        "sex": "Female",
+        "weight_kg": 58,
+        "height_cm": 165,
+        "bmi": 21.3,
+        "ethnicity": "Asian",
+        "alcohol_use": "Rare",
+        "smoking": "Never"
+      },
+      "conditions": [
+        {"name": "Rheumatoid Arthritis", "icd10": "M05.79", "onset": "2022-06-01", "status": "Active"}
+      ],
+      "medications": [
+        {
+          "name": "Methotrexate",
+          "dose": "10mg weekly",
+          "route": "Oral",
+          "start_date": "2022-07-15",
+          "indication": "Rheumatoid Arthritis",
+          "hepatotoxic": true
+        },
+        {
+          "name": "Folic Acid",
+          "dose": "1mg daily",
+          "route": "Oral",
+          "start_date": "2022-07-15",
+          "indication": "Methotrexate supplementation",
+          "hepatotoxic": false
+        }
+      ],
+      "lab_history": [
+        {
+          "date": "2025-11-15",
+          "results": {
+            "ALT": {"value": 28, "unit": "U/L", "reference_range": "7-56", "flag": "Normal"},
+            "AST": {"value": 25, "unit": "U/L", "reference_range": "10-40", "flag": "Normal"}
+          }
+        },
+        {
+          "date": "2026-02-10",
+          "results": {
+            "ALT": {"value": 32, "unit": "U/L", "reference_range": "7-56", "flag": "Normal"},
+            "AST": {"value": 29, "unit": "U/L", "reference_range": "10-40", "flag": "Normal"}
+          }
+        }
+      ],
+      "clinical_notes": [
+        {
+          "date": "2026-02-10",
+          "author": "Dr. Sarah Kim, Rheumatology",
+          "note": "Routine follow-up. RA well-controlled on low-dose MTX. No complaints. Labs normal. Continue current regimen."
+        }
+      ]
+    },
+    {
+      "id": "SV-005",
+      "demographics": {
+        "name": "James Thompson",
+        "age": 58,
+        "sex": "Male",
+        "weight_kg": 85,
+        "height_cm": 178,
+        "bmi": 26.8,
+        "ethnicity": "African American",
+        "alcohol_use": "None",
+        "smoking": "Never"
+      },
+      "conditions": [
+        {"name": "Psoriatic Arthritis", "icd10": "L40.50", "onset": "2021-03-01", "status": "Active"},
+        {"name": "Non-alcoholic Fatty Liver Disease", "icd10": "K76.0", "onset": "2023-01-15", "status": "Active"},
+        {"name": "Hypertension", "icd10": "I10", "onset": "2018-06-01", "status": "Controlled"}
+      ],
+      "medications": [
+        {
+          "name": "Methotrexate",
+          "dose": "20mg weekly",
+          "route": "Subcutaneous",
+          "start_date": "2021-04-15",
+          "indication": "Psoriatic Arthritis",
+          "hepatotoxic": true
+        },
+        {
+          "name": "Folic Acid",
+          "dose": "1mg daily",
+          "route": "Oral",
+          "start_date": "2021-04-15",
+          "indication": "Methotrexate supplementation",
+          "hepatotoxic": false
+        },
+        {
+          "name": "Amlodipine",
+          "dose": "10mg daily",
+          "route": "Oral",
+          "start_date": "2018-07-01",
+          "indication": "Hypertension",
+          "hepatotoxic": false
+        }
+      ],
+      "lab_history": [
+        {
+          "date": "2025-08-01",
+          "results": {
+            "ALT": {"value": 65, "unit": "U/L", "reference_range": "7-56", "flag": "HIGH"},
+            "AST": {"value": 52, "unit": "U/L", "reference_range": "10-40", "flag": "HIGH"}
+          }
+        },
+        {
+          "date": "2026-02-10",
+          "results": {
+            "ALT": {"value": 112, "unit": "U/L", "reference_range": "7-56", "flag": "HIGH"},
+            "AST": {"value": 88, "unit": "U/L", "reference_range": "10-40", "flag": "HIGH"},
+            "Total_Bilirubin": {"value": 1.5, "unit": "mg/dL", "reference_range": "0.1-1.2", "flag": "HIGH"}
+          }
+        }
+      ],
+      "clinical_notes": [
+        {
+          "date": "2026-02-10",
+          "author": "Dr. Lisa Chang, Dermatology/Rheumatology",
+          "note": "Patient with psoriatic arthritis on high-dose MTX. Known NAFLD complicates interpretation of LFTs. ALT 112, AST 88, bilirubin 1.5. Unclear if worsening NAFLD, MTX hepatotoxicity, or both. Discussed risks of continuing MTX with pre-existing liver disease. Patient prefers to continue. Will refer to hepatology for FibroScan."
+        }
+      ]
+    },
+    {
+      "id": "SV-006",
+      "demographics": {
+        "name": "Lisa Martinez",
+        "age": 48,
+        "sex": "Female",
+        "weight_kg": 72,
+        "height_cm": 168,
+        "bmi": 25.5,
+        "ethnicity": "Hispanic",
+        "alcohol_use": "None",
+        "smoking": "Never"
+      },
+      "conditions": [
+        {"name": "Rheumatoid Arthritis", "icd10": "M05.79", "onset": "2023-01-01", "status": "Active"}
+      ],
+      "medications": [
+        {
+          "name": "Methotrexate",
+          "dose": "15mg weekly",
+          "route": "Oral",
+          "start_date": "2023-02-15",
+          "indication": "Rheumatoid Arthritis",
+          "hepatotoxic": true
+        }
+      ],
+      "lab_history": [
+        {
+          "date": "2025-11-01",
+          "results": {
+            "ALT": {"value": 30, "unit": "U/L", "reference_range": "7-56", "flag": "Normal"},
+            "AST": {"value": 28, "unit": "U/L", "reference_range": "10-40", "flag": "Normal"}
+          }
+        },
+        {
+          "date": "2026-02-10",
+          "results": {
+            "ALT": {"value": 35, "unit": "U/L", "reference_range": "7-56", "flag": "Normal"},
+            "AST": {"value": 31, "unit": "U/L", "reference_range": "10-40", "flag": "Normal"}
+          }
+        }
+      ],
+      "clinical_notes": [
+        {
+          "date": "2026-02-10",
+          "author": "Dr. Wright, Rheumatology",
+          "note": "Routine check. Doing well. Labs normal. Continue MTX."
+        }
+      ]
+    },
+    {
+      "id": "SV-007",
+      "demographics": {
+        "name": "Thomas Anderson",
+        "age": 67,
+        "sex": "Male",
+        "weight_kg": 88,
+        "height_cm": 182,
+        "bmi": 26.6,
+        "ethnicity": "Caucasian",
+        "alcohol_use": "Moderate (self-reported)",
+        "smoking": "Former"
+      },
+      "conditions": [
+        {"name": "Rheumatoid Arthritis", "icd10": "M05.79", "onset": "2019-05-01", "status": "Active"},
+        {"name": "Atrial Fibrillation", "icd10": "I48.91", "onset": "2022-09-01", "status": "Active"}
+      ],
+      "medications": [
+        {
+          "name": "Methotrexate",
+          "dose": "15mg weekly",
+          "route": "Oral",
+          "start_date": "2019-06-15",
+          "indication": "Rheumatoid Arthritis",
+          "hepatotoxic": true
+        },
+        {
+          "name": "Amiodarone",
+          "dose": "200mg daily",
+          "route": "Oral",
+          "start_date": "2022-10-01",
+          "indication": "Atrial Fibrillation",
+          "hepatotoxic": true
+        }
+      ],
+      "lab_history": [
+        {
+          "date": "2025-10-01",
+          "results": {
+            "ALT": {"value": 55, "unit": "U/L", "reference_range": "7-56", "flag": "Borderline"},
+            "AST": {"value": 48, "unit": "U/L", "reference_range": "10-40", "flag": "HIGH"}
+          }
+        },
+        {
+          "date": "2026-02-10",
+          "results": {
+            "ALT": {"value": 145, "unit": "U/L", "reference_range": "7-56", "flag": "HIGH"},
+            "AST": {"value": 118, "unit": "U/L", "reference_range": "10-40", "flag": "HIGH"},
+            "GGT": {"value": 95, "unit": "U/L", "reference_range": "9-48", "flag": "HIGH"},
+            "Total_Bilirubin": {"value": 1.8, "unit": "mg/dL", "reference_range": "0.1-1.2", "flag": "HIGH"}
+          }
+        }
+      ],
+      "clinical_notes": [
+        {
+          "date": "2026-02-10",
+          "author": "Dr. Kim, Rheumatology",
+          "note": "Significant LFT elevation in patient on dual hepatotoxic regimen (MTX + amiodarone). ALT 145, AST 118. Similar pattern to SV-001. Holding MTX. Urgent hepatology referral."
+        }
+      ]
+    },
+    {
+      "id": "SV-008",
+      "demographics": {
+        "name": "Patricia Lee",
+        "age": 52,
+        "sex": "Female",
+        "weight_kg": 60,
+        "height_cm": 158,
+        "bmi": 24.0,
+        "ethnicity": "Asian",
+        "alcohol_use": "None",
+        "smoking": "Never"
+      },
+      "conditions": [
+        {"name": "Lupus (SLE)", "icd10": "M32.9", "onset": "2020-04-01", "status": "Active"}
+      ],
+      "medications": [
+        {
+          "name": "Methotrexate",
+          "dose": "10mg weekly",
+          "route": "Oral",
+          "start_date": "2020-05-01",
+          "indication": "SLE",
+          "hepatotoxic": true
+        },
+        {
+          "name": "Hydroxychloroquine",
+          "dose": "200mg twice daily",
+          "route": "Oral",
+          "start_date": "2020-04-15",
+          "indication": "SLE",
+          "hepatotoxic": false
+        }
+      ],
+      "lab_history": [
+        {
+          "date": "2025-11-15",
+          "results": {
+            "ALT": {"value": 22, "unit": "U/L", "reference_range": "7-56", "flag": "Normal"},
+            "AST": {"value": 20, "unit": "U/L", "reference_range": "10-40", "flag": "Normal"}
+          }
+        },
+        {
+          "date": "2026-02-10",
+          "results": {
+            "ALT": {"value": 25, "unit": "U/L", "reference_range": "7-56", "flag": "Normal"},
+            "AST": {"value": 23, "unit": "U/L", "reference_range": "10-40", "flag": "Normal"}
+          }
+        }
+      ],
+      "clinical_notes": [
+        {
+          "date": "2026-02-10",
+          "author": "Dr. Wong, Rheumatology",
+          "note": "SLE stable. Labs normal. No concerns."
+        }
+      ]
+    }
+  ],
+  "faers_reference_data": {
+    "methotrexate": {
+      "drug_name": "Methotrexate",
+      "total_reports_faers": 142856,
+      "hepatic_events": {
+        "total": 18571,
+        "percentage": 13.0,
+        "breakdown": {
+          "hepatotoxicity": 6428,
+          "liver_function_test_abnormal": 5142,
+          "hepatic_enzyme_increased": 3857,
+          "jaundice": 1571,
+          "hepatic_failure": 857,
+          "liver_fibrosis": 716
+        }
+      },
+      "serious_outcomes": {
+        "hospitalization": 45.2,
+        "life_threatening": 8.7,
+        "death": 3.2,
+        "disability": 5.1
+      },
+      "source": "openFDA FAERS Database (2004-2025)",
+      "last_updated": "2025-Q4"
+    },
+    "amiodarone": {
+      "drug_name": "Amiodarone",
+      "total_reports_faers": 89432,
+      "hepatic_events": {
+        "total": 13415,
+        "percentage": 15.0,
+        "breakdown": {
+          "hepatotoxicity": 4472,
+          "liver_function_test_abnormal": 3578,
+          "hepatic_enzyme_increased": 2683,
+          "hepatic_failure": 1342,
+          "jaundice": 894,
+          "cirrhosis": 446
+        }
+      },
+      "serious_outcomes": {
+        "hospitalization": 52.1,
+        "life_threatening": 12.3,
+        "death": 5.8,
+        "disability": 4.2
+      },
+      "source": "openFDA FAERS Database (2004-2025)",
+      "last_updated": "2025-Q4"
+    }
+  }
+}

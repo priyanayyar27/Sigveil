@@ -1,0 +1,15 @@
+# Core dependencies (always required)
+streamlit>=1.30.0
+plotly>=5.18.0
+pandas>=2.0.0
+pillow>=10.0.0
+requests>=2.31.0
+fpdf2>=2.7.0
+
+# MedGemma dependencies (required for LIVE mode — GPU environments only)
+# Install these on Kaggle T4 or local GPU setup:
+#   pip install transformers torch accelerate
+# These are NOT required for pre-computed (demo) mode.
+# transformers>=4.50.0
+# torch>=2.0.0
+# accelerate>=0.26.0
